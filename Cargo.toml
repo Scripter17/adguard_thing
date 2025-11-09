@@ -1,0 +1,11 @@
+[package]
+name = "adguard_thing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+regex = "1.12.2"
+regex-automata = "0.1.9"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+thiserror = "2.0.17"
